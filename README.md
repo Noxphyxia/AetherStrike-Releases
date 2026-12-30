@@ -23,11 +23,11 @@ Stand at the desired center and choose **Create / Join → Internet → Create R
 
 The host PC runs the room. Internet rooms start a bundled Windows x64 helper, AetherStrike.Link, which uses iroh for encrypted connections and public development relays. Participants share callsigns, loadouts, positions and shot paths with the host. Invites contain connection information and peers may see each other's IP addresses. Only exchange codes with people you trust. Use the separate LAN option only on trusted networks.
 
-Hold **Tab** in first person or hold the scoreboard button in **Room** to see kills, deaths and K/D. Acid is green and Hydro is blue. OBJ is reserved for future modes. After elimination choose a weapon and respawn after five seconds. Protection lasts three seconds or until you fire.
+Hold **Tab** in first person or hold the scoreboard button in **Room** to see kills, deaths and K/D. Acid is green and Hydro is blue. OBJ is reserved for future modes. After elimination choose a weapon and respawn when the timer expires. Protection lasts three seconds or until you fire.
 
 **Profile** saves live stats locally across characters on this PC. Draws and unfinished games count as played. Practice is excluded. A shotgun blast counts as one shot, with head hits taking priority. K/D uses kills when deaths are zero.
 
-## Playtest 0.0.13.1
+## Playtest 0.0.13.2
 
 Update everyone before hosting. Copy a trusted friend's full AS1 invite and choose **Join from clipboard**. Only room members receive character IDs, positions, weapons and aim information. The host also receives displayed race, estimated height and shot paths.
 
@@ -36,6 +36,7 @@ Update everyone before hosting. Copy a trusted friend's full AS1 invite and choo
 - Hold **Alt** in first person to switch weapons in either practice mode. Switching preserves HP. Competitive loadouts still lock until death. Practice eliminations use the short beep from the kill clip. Matches retain the spoken confirmation.
 - Watch the other player from the front. Their weapon should rest diagonally, rise during fire, and lift higher when aiming. Shared pose timing and physics need in-game verification. Rigs without the expected humanoid joints use a simpler tipping motion.
 - The Room panel shows the rendered race, estimated height and assigned HP. Lalafell start with 100, Elezen and Viera with 130, Roegadyn and Hrothgar with 145, and everyone else with 125. Height is estimated from the rendered skeleton. Test unusual scaling before a match.
+- **Ragdoll duration** in Practice, Settings or Create / Join sets a 5–60 second timer, default 5. Set it before creating the room. The host controls the room timer and respawn delay. Solo targets use your own setting. Falls tip away from the shooter without changing actual character positions.
 - KIA fades to black on elimination. The fall uses a local joint simulation with a flat floor. Remote grips, falls and appearance overrides are experimental. Scene weapons require Penumbra on each viewing PC.
 - After Match Over the host can press **Rematch**. Select loadouts again and return to spawn.
 
