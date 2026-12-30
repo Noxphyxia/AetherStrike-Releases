@@ -3,7 +3,7 @@
     "Author": "Noxphyxia",
     "Name": "AetherStrike",
     "InternalName": "AetherStrike.Plugin",
-    "AssemblyVersion": "0.0.12.1",
+    "AssemblyVersion": "0.0.12.2",
     "Tags": [
       "camera",
       "first person",
@@ -16,11 +16,11 @@
     "IconUrl": "https://raw.githubusercontent.com/Noxphyxia/AetherStrike-Releases/main/icon.png",
     "RepoUrl": "https://github.com/Noxphyxia/AetherStrike-Releases",
     "AcceptsFeedback": false,
-    "Changelog": "Brush lettering and paint streaks for match notices and scoreboard, pointed Acid crosshair, practice-only distance and first-person preview from Create / Join. Outdoor radius stays at 50–500 yalms with automatic pad placement. Update all players before joining.",
-    "LastUpdate": 1798648161,
+    "Changelog": "First-person weapon visibility hotfix. Retry delayed Penumbra mappings and automatically use the bundled weapon overlay if native loading fails. Re-enter FPS to retry native rendering.",
+    "LastUpdate": 1798650074,
     "DownloadCount": 0,
-    "DownloadLinkInstall": "https://github.com/Noxphyxia/AetherStrike-Releases/releases/download/v0.0.12.1/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/Noxphyxia/AetherStrike-Releases/releases/download/v0.0.12.1/latest.zip",
-    "DownloadLinkTesting": "https://github.com/Noxphyxia/AetherStrike-Releases/releases/download/v0.0.12.1/latest.zip"
+    "DownloadLinkInstall": "https://github.com/Noxphyxia/AetherStrike-Releases/releases/download/v0.0.12.2/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/Noxphyxia/AetherStrike-Releases/releases/download/v0.0.12.2/latest.zip",
+    "DownloadLinkTesting": "https://github.com/Noxphyxia/AetherStrike-Releases/releases/download/v0.0.12.2/latest.zip"
   }
 ]
