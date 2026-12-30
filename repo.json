@@ -3,7 +3,7 @@
     "Author": "Noxphyxia",
     "Name": "AetherStrike",
     "InternalName": "AetherStrike.Plugin",
-    "AssemblyVersion": "0.0.11.1",
+    "AssemblyVersion": "0.0.12.0",
     "Tags": [
       "camera",
       "first person",
@@ -11,16 +11,16 @@
     ],
     "DalamudApiLevel": 15,
     "ApplicableVersion": "any",
-    "Punchline": "First-person practice and private arena setup.",
-    "Description": "Open /astrike to practice with targets and clays or host an arena test. Native weapons require Penumbra. Internet rooms launch the bundled Link helper and share setup positions with the host. PvP damage is not yet implemented.",
+    "Punchline": "First-person practice and private matches.",
+    "Description": "Open /astrike for practice, private matches and your local profile. Hold Tab in a match for scores. Native weapons require Penumbra. Internet rooms run the bundled Link helper and share positions and shots with the host.",
     "IconUrl": "https://raw.githubusercontent.com/Noxphyxia/AetherStrike-Releases/main/icon.png",
     "RepoUrl": "https://github.com/Noxphyxia/AetherStrike-Releases",
     "AcceptsFeedback": false,
-    "Changelog": "Fix Create Room and Join Room input handling. Show validation errors by the buttons, connection progress, and a smaller-radius retry for blocked spawns.",
-    "LastUpdate": 1798643933,
+    "Changelog": "Acid vs Hydro and FFA rooms with live scoring, Tab scoreboard, respawns and local profiles. Update all players before joining.",
+    "LastUpdate": 1798646102,
     "DownloadCount": 0,
-    "DownloadLinkInstall": "https://github.com/Noxphyxia/AetherStrike-Releases/releases/download/v0.0.11.1/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/Noxphyxia/AetherStrike-Releases/releases/download/v0.0.11.1/latest.zip",
-    "DownloadLinkTesting": "https://github.com/Noxphyxia/AetherStrike-Releases/releases/download/v0.0.11.1/latest.zip"
+    "DownloadLinkInstall": "https://github.com/Noxphyxia/AetherStrike-Releases/releases/download/v0.0.12.0/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/Noxphyxia/AetherStrike-Releases/releases/download/v0.0.12.0/latest.zip",
+    "DownloadLinkTesting": "https://github.com/Noxphyxia/AetherStrike-Releases/releases/download/v0.0.12.0/latest.zip"
   }
 ]
