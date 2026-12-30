@@ -27,4 +27,16 @@ Hold **Tab** in first person or hold the scoreboard button in **Room** to see ki
 
 **Profile** saves live stats locally across characters on this PC. Draws and unfinished games count as played. Practice is excluded. A shotgun blast counts as one shot, with head hits taking priority. K/D uses kills when deaths are zero.
 
-This experimental build uses approximate hit volumes and 125 HP. The host uses reported player positions and scenery-clipped shots without latency compensation. Remote weapon animations are still in development. Third-party plugins may break after game updates.
+## Playtest 0.0.13.0
+
+Update everyone before hosting. Copy a trusted friend's full AS1 invite and choose **Join from clipboard**. Only room members receive character IDs, positions, weapons and aim information. The host also receives displayed race, estimated height and shot paths.
+
+- **Practice → Enter first person** lets you practice locally on visible players, mobs and NPCs. A hit shows temporary health on your screen. Their actual HP and actions stay untouched.
+- **Create / Join → Shared practice** lets friends spawn and spar immediately without affecting scores or lifetime stats. Anyone in the room can join mid-session.
+- The Room panel shows the rendered race, estimated height and assigned HP. Lalafell start with 100, Elezen and Viera with 130, Roegadyn and Hrothgar with 145, and everyone else with 125. Height is estimated from the rendered skeleton. Test unusual scaling before a match.
+- KIA fades to black on elimination. The fall uses a local joint simulation with a flat floor. Remote grips, falls and appearance overrides are experimental. Scene weapons require Penumbra on each viewing PC.
+- After Match Over the host can press **Rematch**. Select loadouts again and return to spawn.
+
+If the overlay appears, open **Settings → Weapon and hands**. Check the Penumbra base and last failure. A personal collection can work while the base is unassigned. If needed, assign a real collection with no enabled mods as base. **This changes Penumbra globally for unassigned objects and persists outside AetherStrike.** Record the old selection before applying and restore it in Penumbra if needed. Re-enter first person and check for Native model loaded. If a valid base is already set, share the displayed error before changing anything.
+
+The host uses approximate hit volumes and scenery-clipped shots without latency compensation. Third-party plugins may break after game updates.
