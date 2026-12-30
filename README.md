@@ -17,7 +17,9 @@ Keep the repository enabled. Use Dalamud's normal plugin updates for new release
 
 ## Internet room test
 
-Everyone should use the same version. Stand at the desired center and choose **Create / Join → Internet → Create Room**. If the requested radius fails the terrain check, auto-fit tries smaller arenas. Check the actual radius in **Room**. Share the full room code privately. Guests paste the code and choose **Join Room**. Choose weapons and teams, enter first person and move to the marked spawns. Once everyone is ready the host holds Alt and clicks the countdown button.
+Everyone should use the same version. Use **Enter first person** on **Create / Join** to scout an area. Press Esc to return. The distance readout is available in Practice only.
+
+Stand at the desired center and choose **Create / Join → Internet → Create Room**. Outdoor radii range from 50 to 500 yalms. Spawn pads can move inward to clear ground. Housing automatically uses a smaller radius. Weapon range remains 200 yalms. Share the full room code privately. Guests paste the code and choose **Join Room**. Choose weapons and teams, enter first person and move to the marked spawns. Once everyone is ready the host holds Alt and clicks the countdown button. Esc clears readiness and cancels a pending countdown while keeping your weapon. Return to first person in your spawn to ready up again.
 
 The host PC runs the room. Internet rooms start a bundled Windows x64 helper, AetherStrike.Link, which uses iroh for encrypted connections and public development relays. Participants share callsigns, loadouts, positions and shot paths with the host. Invites contain connection information and peers may see each other's IP addresses. Only exchange codes with people you trust. Use the separate LAN option only on trusted networks.
 
