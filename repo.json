@@ -3,7 +3,7 @@
     "Author": "Noxphyxia",
     "Name": "AetherStrike",
     "InternalName": "AetherStrike.Plugin",
-    "AssemblyVersion": "0.0.13.1",
+    "AssemblyVersion": "0.0.13.2",
     "Tags": [
       "camera",
       "first person",
@@ -16,11 +16,11 @@
     "IconUrl": "https://raw.githubusercontent.com/Noxphyxia/AetherStrike-Releases/main/icon.png",
     "RepoUrl": "https://github.com/Noxphyxia/AetherStrike-Releases",
     "AcceptsFeedback": false,
-    "Changelog": "Practice weapon switching with Alt, local world targets in shared practice, short practice kill beep, observer carry poses and updated falls. Update all players.",
-    "LastUpdate": 1798665686,
+    "Changelog": "Head and hair follow falling bodies, directional knockback, 5 to 60 second ragdoll and respawn slider, and pointed brush hit markers. Update all players.",
+    "LastUpdate": 1798666627,
     "DownloadCount": 0,
-    "DownloadLinkInstall": "https://github.com/Noxphyxia/AetherStrike-Releases/releases/download/v0.0.13.1/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/Noxphyxia/AetherStrike-Releases/releases/download/v0.0.13.1/latest.zip",
-    "DownloadLinkTesting": "https://github.com/Noxphyxia/AetherStrike-Releases/releases/download/v0.0.13.1/latest.zip"
+    "DownloadLinkInstall": "https://github.com/Noxphyxia/AetherStrike-Releases/releases/download/v0.0.13.2/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/Noxphyxia/AetherStrike-Releases/releases/download/v0.0.13.2/latest.zip",
+    "DownloadLinkTesting": "https://github.com/Noxphyxia/AetherStrike-Releases/releases/download/v0.0.13.2/latest.zip"
   }
 ]
