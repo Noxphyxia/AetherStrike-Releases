@@ -3,7 +3,7 @@
     "Author": "Noxphyxia",
     "Name": "AetherStrike",
     "InternalName": "AetherStrike.Plugin",
-    "AssemblyVersion": "0.0.13.0",
+    "AssemblyVersion": "0.0.13.1",
     "Tags": [
       "camera",
       "first person",
@@ -16,11 +16,11 @@
     "IconUrl": "https://raw.githubusercontent.com/Noxphyxia/AetherStrike-Releases/main/icon.png",
     "RepoUrl": "https://github.com/Noxphyxia/AetherStrike-Releases",
     "AcceptsFeedback": false,
-    "Changelog": "Shared practice, local NPC and player targets, displayed-race HP and scaled hitboxes, KIA, experimental remote weapons and falls, rematches, weapon tuning and Join from clipboard. Update all players. Check Settings > Weapon and hands for Penumbra diagnostics. Rooms now sync in-game actor IDs and aim.",
-    "LastUpdate": 1798661325,
+    "Changelog": "Practice weapon switching with Alt, local world targets in shared practice, short practice kill beep, observer carry poses and updated falls. Update all players.",
+    "LastUpdate": 1798665686,
     "DownloadCount": 0,
-    "DownloadLinkInstall": "https://github.com/Noxphyxia/AetherStrike-Releases/releases/download/v0.0.13.0/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/Noxphyxia/AetherStrike-Releases/releases/download/v0.0.13.0/latest.zip",
-    "DownloadLinkTesting": "https://github.com/Noxphyxia/AetherStrike-Releases/releases/download/v0.0.13.0/latest.zip"
+    "DownloadLinkInstall": "https://github.com/Noxphyxia/AetherStrike-Releases/releases/download/v0.0.13.1/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/Noxphyxia/AetherStrike-Releases/releases/download/v0.0.13.1/latest.zip",
+    "DownloadLinkTesting": "https://github.com/Noxphyxia/AetherStrike-Releases/releases/download/v0.0.13.1/latest.zip"
   }
 ]
