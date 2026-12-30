@@ -3,7 +3,7 @@
     "Author": "Noxphyxia",
     "Name": "AetherStrike",
     "InternalName": "AetherStrike.Plugin",
-    "AssemblyVersion": "0.0.12.0",
+    "AssemblyVersion": "0.0.12.1",
     "Tags": [
       "camera",
       "first person",
@@ -16,11 +16,11 @@
     "IconUrl": "https://raw.githubusercontent.com/Noxphyxia/AetherStrike-Releases/main/icon.png",
     "RepoUrl": "https://github.com/Noxphyxia/AetherStrike-Releases",
     "AcceptsFeedback": false,
-    "Changelog": "Acid vs Hydro and FFA rooms with live scoring, Tab scoreboard, respawns and local profiles. Update all players before joining.",
-    "LastUpdate": 1798646102,
+    "Changelog": "Brush lettering and paint streaks for match notices and scoreboard, pointed Acid crosshair, practice-only distance and first-person preview from Create / Join. Outdoor radius stays at 50–500 yalms with automatic pad placement. Update all players before joining.",
+    "LastUpdate": 1798648161,
     "DownloadCount": 0,
-    "DownloadLinkInstall": "https://github.com/Noxphyxia/AetherStrike-Releases/releases/download/v0.0.12.0/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/Noxphyxia/AetherStrike-Releases/releases/download/v0.0.12.0/latest.zip",
-    "DownloadLinkTesting": "https://github.com/Noxphyxia/AetherStrike-Releases/releases/download/v0.0.12.0/latest.zip"
+    "DownloadLinkInstall": "https://github.com/Noxphyxia/AetherStrike-Releases/releases/download/v0.0.12.1/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/Noxphyxia/AetherStrike-Releases/releases/download/v0.0.12.1/latest.zip",
+    "DownloadLinkTesting": "https://github.com/Noxphyxia/AetherStrike-Releases/releases/download/v0.0.12.1/latest.zip"
   }
 ]
