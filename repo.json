@@ -3,7 +3,7 @@
     "Author": "Noxphyxia",
     "Name": "AetherStrike",
     "InternalName": "AetherStrike.Plugin",
-    "AssemblyVersion": "0.0.12.2",
+    "AssemblyVersion": "0.0.13.0",
     "Tags": [
       "camera",
       "first person",
@@ -12,15 +12,15 @@
     "DalamudApiLevel": 15,
     "ApplicableVersion": "any",
     "Punchline": "First-person practice and private matches.",
-    "Description": "Open /astrike for practice, private matches and your local profile. Hold Tab in a match for scores. Native weapons require Penumbra. Internet rooms run the bundled Link helper and share positions and shots with the host.",
+    "Description": "Open /astrike for practice, private matches and your local profile. Hold Tab in a match for scores. Native weapons require Penumbra. Rooms sync character IDs, positions, weapons and aim. The host receives race, height and shots. Internet uses the bundled Link helper.",
     "IconUrl": "https://raw.githubusercontent.com/Noxphyxia/AetherStrike-Releases/main/icon.png",
     "RepoUrl": "https://github.com/Noxphyxia/AetherStrike-Releases",
     "AcceptsFeedback": false,
-    "Changelog": "First-person weapon visibility hotfix. Retry delayed Penumbra mappings and automatically use the bundled weapon overlay if native loading fails. Re-enter FPS to retry native rendering.",
-    "LastUpdate": 1798650074,
+    "Changelog": "Shared practice, local NPC and player targets, displayed-race HP and scaled hitboxes, KIA, experimental remote weapons and falls, rematches, weapon tuning and Join from clipboard. Update all players. Check Settings > Weapon and hands for Penumbra diagnostics. Rooms now sync in-game actor IDs and aim.",
+    "LastUpdate": 1798661325,
     "DownloadCount": 0,
-    "DownloadLinkInstall": "https://github.com/Noxphyxia/AetherStrike-Releases/releases/download/v0.0.12.2/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/Noxphyxia/AetherStrike-Releases/releases/download/v0.0.12.2/latest.zip",
-    "DownloadLinkTesting": "https://github.com/Noxphyxia/AetherStrike-Releases/releases/download/v0.0.12.2/latest.zip"
+    "DownloadLinkInstall": "https://github.com/Noxphyxia/AetherStrike-Releases/releases/download/v0.0.13.0/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/Noxphyxia/AetherStrike-Releases/releases/download/v0.0.13.0/latest.zip",
+    "DownloadLinkTesting": "https://github.com/Noxphyxia/AetherStrike-Releases/releases/download/v0.0.13.0/latest.zip"
   }
 ]
