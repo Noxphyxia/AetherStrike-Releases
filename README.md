@@ -1,6 +1,6 @@
 # AetherStrike for Dalamud
 
-First-person practice and private arena setup for FFXIV. This repository distributes compiled builds and the Dalamud update feed.
+First-person practice and private matches for FFXIV. This repository distributes compiled builds and the Dalamud update feed.
 
 ## Install once
 
@@ -17,8 +17,12 @@ Keep the repository enabled. Use Dalamud's normal plugin updates for new release
 
 ## Internet room test
 
-Everyone should use the same version. Stand at the desired center and choose **Private Room → Internet → Create Room**. Share the full room code privately. Guests paste the code and choose **Join Room**. Choose weapons and teams, enter first person and move to the marked spawns. Once everyone is ready the host holds Alt and clicks the countdown button.
+Everyone should use the same version. Stand at the desired center and choose **Create / Join → Internet → Create Room**. If the requested radius fails the terrain check, auto-fit tries smaller arenas. Check the actual radius in **Room**. Share the full room code privately. Guests paste the code and choose **Join Room**. Choose weapons and teams, enter first person and move to the marked spawns. Once everyone is ready the host holds Alt and clicks the countdown button.
 
-The host PC runs the room. Internet rooms start a bundled Windows x64 helper, AetherStrike.Link, which uses iroh for encrypted connections and public development relays. Participants share callsigns, loadouts and setup information including positions with the host. Invites contain connection information and peers may see each other's IP addresses. Only exchange codes with people you trust. Use the separate LAN option only on trusted networks.
+The host PC runs the room. Internet rooms start a bundled Windows x64 helper, AetherStrike.Link, which uses iroh for encrypted connections and public development relays. Participants share callsigns, loadouts, positions and shot paths with the host. Invites contain connection information and peers may see each other's IP addresses. Only exchange codes with people you trust. Use the separate LAN option only on trusted networks.
 
-This experimental build supports solo practice, rosters, spawn validation and a shared timer. Remote weapon animations and player damage are in development. Third-party plugins may break after game updates.
+Hold **Tab** in first person or hold the scoreboard button in **Room** to see kills, deaths and K/D. Acid is green and Hydro is blue. OBJ is reserved for future modes. After elimination choose a weapon and respawn after five seconds. Protection lasts three seconds or until you fire.
+
+**Profile** saves live stats locally across characters on this PC. Draws and unfinished games count as played. Practice is excluded. A shotgun blast counts as one shot, with head hits taking priority. K/D uses kills when deaths are zero.
+
+This experimental build uses approximate hit volumes and 125 HP. The host uses reported player positions and scenery-clipped shots without latency compensation. Remote weapon animations are still in development. Third-party plugins may break after game updates.
