@@ -27,12 +27,14 @@ Hold **Tab** in first person or hold the scoreboard button in **Room** to see ki
 
 **Profile** saves live stats locally across characters on this PC. Draws and unfinished games count as played. Practice is excluded. A shotgun blast counts as one shot, with head hits taking priority. K/D uses kills when deaths are zero.
 
-## Playtest 0.0.13.0
+## Playtest 0.0.13.1
 
 Update everyone before hosting. Copy a trusted friend's full AS1 invite and choose **Join from clipboard**. Only room members receive character IDs, positions, weapons and aim information. The host also receives displayed race, estimated height and shot paths.
 
 - **Practice → Enter first person** lets you practice locally on visible players, mobs and NPCs. A hit shows temporary health on your screen. Their actual HP and actions stay untouched.
-- **Create / Join → Shared practice** lets friends spawn and spar immediately without affecting scores or lifetime stats. Anyone in the room can join mid-session.
+- **Create / Join → Shared practice** lets friends spawn and spar immediately without affecting scores or lifetime stats. Anyone in the room can join mid-session. Nearby nonparticipants and NPCs are also local practice targets. Their simulated health and falls stay on the shooter's PC. Room members instead use host-confirmed hits.
+- Hold **Alt** in first person to switch weapons in either practice mode. Switching preserves HP. Competitive loadouts still lock until death. Practice eliminations use the short beep from the kill clip. Matches retain the spoken confirmation.
+- Watch the other player from the front. Their weapon should rest diagonally, rise during fire, and lift higher when aiming. Shared pose timing and physics need in-game verification. Rigs without the expected humanoid joints use a simpler tipping motion.
 - The Room panel shows the rendered race, estimated height and assigned HP. Lalafell start with 100, Elezen and Viera with 130, Roegadyn and Hrothgar with 145, and everyone else with 125. Height is estimated from the rendered skeleton. Test unusual scaling before a match.
 - KIA fades to black on elimination. The fall uses a local joint simulation with a flat floor. Remote grips, falls and appearance overrides are experimental. Scene weapons require Penumbra on each viewing PC.
 - After Match Over the host can press **Rematch**. Select loadouts again and return to spawn.
