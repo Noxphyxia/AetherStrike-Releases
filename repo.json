@@ -3,7 +3,7 @@
     "Author": "Noxphyxia",
     "Name": "AetherStrike",
     "InternalName": "AetherStrike.Plugin",
-    "AssemblyVersion": "0.0.11.0",
+    "AssemblyVersion": "0.0.11.1",
     "Tags": [
       "camera",
       "first person",
@@ -13,14 +13,14 @@
     "ApplicableVersion": "any",
     "Punchline": "First-person practice and private arena setup.",
     "Description": "Open /astrike to practice with targets and clays or host an arena test. Native weapons require Penumbra. Internet rooms launch the bundled Link helper and share setup positions with the host. PvP damage is not yet implemented.",
+    "IconUrl": "https://raw.githubusercontent.com/Noxphyxia/AetherStrike-Releases/main/icon.png",
     "RepoUrl": "https://github.com/Noxphyxia/AetherStrike-Releases",
     "AcceptsFeedback": false,
-    "Changelog": "Host private TDM or free-for-all arena tests with team selection, marked spawns and a synchronized countdown. Player damage and remote weapon animations are still in development.",
-    "LastUpdate": 1798643204,
+    "Changelog": "Fix Create Room and Join Room input handling. Show validation errors by the buttons, connection progress, and a smaller-radius retry for blocked spawns.",
+    "LastUpdate": 1798643933,
     "DownloadCount": 0,
-    "DownloadLinkInstall": "https://github.com/Noxphyxia/AetherStrike-Releases/releases/download/v0.0.11.0/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/Noxphyxia/AetherStrike-Releases/releases/download/v0.0.11.0/latest.zip",
-    "DownloadLinkTesting": "https://github.com/Noxphyxia/AetherStrike-Releases/releases/download/v0.0.11.0/latest.zip",
-    "IconUrl": "https://raw.githubusercontent.com/Noxphyxia/AetherStrike-Releases/main/icon.png"
+    "DownloadLinkInstall": "https://github.com/Noxphyxia/AetherStrike-Releases/releases/download/v0.0.11.1/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/Noxphyxia/AetherStrike-Releases/releases/download/v0.0.11.1/latest.zip",
+    "DownloadLinkTesting": "https://github.com/Noxphyxia/AetherStrike-Releases/releases/download/v0.0.11.1/latest.zip"
   }
 ]
